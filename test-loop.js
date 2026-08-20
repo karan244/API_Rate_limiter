@@ -6,7 +6,7 @@ async function runTest() {
     
     const sleep = (ms) => new Promise(resolve => setTimeout(resolve, ms));
 
-    for (let i = 1; i <= 10; i++) {
+    for (let i = 1; i <= 15; i++) {
         try {
             const response = await fetch('http://127.0.0.1:3000/api/data');
             const data = await response.json();
